@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sign Up</title>
+<style>
+body{font-family:Arial;background:#f4f7fb}
+.box{max-width:400px;margin:80px auto;background:white;padding:40px;border-radius:10px}
+input{width:100%;padding:14px;margin-bottom:15px}
+button{background:#c62828;color:white;padding:14px;width:100%;border:none;border-radius:5px;cursor:pointer}
+p{text-align:center;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>Create Account</h1>
+<input id="fullname" placeholder="Full Name">
+<input id="newEmail" placeholder="Email">
+<input id="newPassword" type="password" placeholder="Password">
+<input id="confirmPassword" type="password" placeholder="Confirm Password">
+<button onclick="signup()">Sign Up</button>
+
+<p>Already have an account? <a href="login.html" style="color:#c62828;text-decoration:none;">Login</a></p>
+</div>
+
+<script>
+function signup(){
+  const fullname = document.getElementById("fullname").value.trim();
+  const email = document.getElementById("newEmail").value.trim();
+  const password = document.getElementById("newPassword").value;
+  const confirmPassword = document.getElementById("confirmPassword").value;
+
+  if(!fullname || !email || !password || !confirmPassword){
+    alert("Please fill in all fields.");
+    return;
+  }
+
+  if(password !== confirmPassword){
+    alert("Passwords do not match!");
+    return;
+  }
+
+  // Save info in localStorage (simple storage for now)
+  localStorage.setItem("fullname", fullname);
+  localStorage.setItem("email", email);
+  localStorage.setItem("password", password);
+
+  alert("Account Created Successfully!");
+  window.location.href="jaly.html";
+}
+</script>
+</body>
+</html>

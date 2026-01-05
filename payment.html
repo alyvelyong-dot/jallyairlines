@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Payment | Jaly Airlines</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial;margin:0;background:#f5f6f8}
+nav{background:#fff;padding:15px 40px;display:flex;justify-content:space-between}
+nav a{text-decoration:none;margin-left:15px;color:#333;font-weight:600}
+.container{max-width:700px;margin:60px auto;background:#fff;padding:40px;border-radius:10px}
+input{width:100%;padding:14px;margin-bottom:15px;border:1px solid #ccc;border-radius:5px}
+button{background:#c62828;color:#fff;padding:14px 40px;border:none;border-radius:30px;cursor: pointer;}
+</style>
+</head>
+
+<body>
+<nav>
+  <strong>JALY Airlines</strong>
+  <div>
+    <a href="seat.html">Back</a>
+  
+  </div>
+</nav>
+
+<div class="container">
+<h1>Payment</h1>
+<input placeholder="Card Number">
+<input placeholder="Card Holder Name">
+<input placeholder="Expiry Date">
+<input placeholder="CVV">
+<button onclick="pay()">Pay Now</button>
+</div>
+
+<script>
+function pay(){window.location.href="confirm.html";}
+</script>
+</body>
+</html>

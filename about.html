@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Cabin Classes | Jaly Airlines</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* NAVBAR */
+header{
+    background:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo{
+    font-size:24px;
+    font-weight:800;
+    color:#0a2f6b;
+}
+
+.logo span{
+    color:#d62828;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#0a2f6b;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#d62828;
+}
+
+/* HERO */
+.hero{
+    position:relative;
+    height:55vh;
+}
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(10,47,107,0.65);
+}
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:white;
+    z-index:1;
+}
+
+.hero-text h1{
+    font-size:48px;
+}
+
+.hero-text p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* CLASSES SECTION */
+.classes{
+    max-width:1200px;
+    margin:70px auto;
+    padding:0 30px;
+}
+
+.class-cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+/* CLICKABLE CARD */
+.card-link{
+    text-decoration:none;
+    color:inherit;
+}
+
+.class-card{
+    background:white;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 6px 20px rgba(0,0,0,0.15);
+    transition:transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.class-card:hover{
+    transform:translateY(-15px) scale(1.02);
+    box-shadow:0 14px 35px rgba(0,0,0,0.25);
+}
+
+.class-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.class-content{
+    padding:25px;
+}
+
+.class-content h3{
+    color:#0a2f6b;
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+.class-content p{
+    font-size:14px;
+    color:#555;
+    line-height:1.6;
+}
+
+.tag{
+    display:inline-block;
+    margin-top:15px;
+    padding:6px 14px;
+    background:#0a2f6b;
+    color:white;
+    border-radius:20px;
+    font-size:12px;
+}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+    .class-cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:700px){
+    .class-cards{
+        grid-template-columns:1fr;
+    }
+
+    .hero-text h1{
+        font-size:34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">Jaly<span>Air</span>lines</div>
+    <nav>
+        <a href="jaly.html">Home</a>
+        <a href="about.html">Classes</a>
+        <a href="search.html">Flights</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <img src="cabin.png" alt="Cabin">
+    <div class="hero-text">
+        <h1>Our Cabin Experience</h1>
+        <p>Choose the class that fits your journey</p>
+    </div>
+</section>
+
+<!-- CABIN CLASSES -->
+<section class="classes">
+    <div class="class-cards">
+
+        <!-- ECONOMY -->
+        <a href="#" class="card-link">
+            <div class="class-card">
+                <img src="economy.png" alt="Economy Class">
+                <div class="class-content">
+                    <h3>Economy Class</h3>
+                    <p>Affordable comfort with ergonomic seats, inflight meals, and friendly service.</p>
+                    <span class="tag">Best Value</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- PREMIUM ECONOMY -->
+        <a href="#" class="card-link">
+            <div class="class-card">
+                <img src="premium.png" alt="Premium Economy">
+                <div class="class-content">
+                    <h3>Premium Economy</h3>
+                    <p>Extra legroom, priority boarding, and enhanced dining experience.</p>
+                    <span class="tag">Extra Comfort</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- BUSINESS -->
+        <a href="#" class="card-link">
+            <div class="class-card">
+                <img src="business.png" alt="Business Class">
+                <div class="class-content">
+                    <h3>Business Class</h3>
+                    <p>Lie-flat seats, premium meals, lounge access, and personalized service.</p>
+                    <span class="tag">Premium</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- FIRST CLASS -->
+        <a href="#" class="card-link">
+            <div class="class-card">
+                <img src="first class.png" alt="First Class">
+                <div class="class-content">
+                    <h3>First Class</h3>
+                    <p>Ultimate luxury with private suites, fine dining, and world-class exclusivity.</p>
+                    <span class="tag">Luxury</span>
+                </div>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+</body>
+</html>

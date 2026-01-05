@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Economy Class | JALY Airlines</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* NAVBAR */
+header{
+    background:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo{
+    font-size:24px;
+    font-weight:800;
+    color:#0a2f6b;
+}
+
+.logo span{
+    color:#d62828;
+}
+
+nav a{
+    margin-left:18px;
+    text-decoration:none;
+    color:#0a2f6b;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#d62828;
+}
+
+/* HERO */
+.hero{
+    position:relative;
+    height:55vh;
+}
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(10,47,107,0.65);
+}
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:white;
+    text-align:center;
+    z-index:1;
+}
+
+.hero-text h1{
+    font-size:48px;
+}
+
+.hero-text p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* CONTENT */
+.content{
+    max-width:1100px;
+    margin:80px auto;
+    padding:0 30px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.content img{
+    width:100%;
+    border-radius:25px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.15);
+}
+
+.details h2{
+    color:#0a2f6b;
+    margin-bottom:15px;
+}
+
+.details p{
+    color:#555;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.features{
+    list-style:none;
+}
+
+.features li{
+    margin-bottom:10px;
+    color:#333;
+}
+
+.features li::before{
+    content:"✈️ ";
+}
+
+/* CTA */
+.book-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#d62828;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:18px;
+}
+
+.book-btn:hover{
+    background:#b71f1f;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .content{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">JALY <span>Air</span>lines</div>
+    <nav>
+        <a href="jaly.html">Home</a>
+        <a href="about.html">Cabin Classes</a>
+        <a href="search.html">Search Flights</a>
+        <a href="booking.html">Booking</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <img src="economy.png" alt="Economy Class Cabin">
+    <div class="hero-text">
+        <h1>Economy Class</h1>
+        <p>Comfortable • Affordable • Reliable</p>
+    </div>
+</section>
+
+<!-- CONTENT -->
+<section class="content">
+    <img src="https://images.unsplash.com/photo-1519985176271-adb1088fa94c" alt="Economy Seat">
+
+    <div class="details">
+        <h2>Fly Smart with Economy Class</h2>
+        <p>
+            Jaly Airlines Economy Class offers the perfect balance of comfort and value.
+            Enjoy ergonomic seating, quality meals, and in-flight entertainment designed

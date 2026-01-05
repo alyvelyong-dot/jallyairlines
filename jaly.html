@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaly Airlines | Home</title>
+
+<style>
+.promos{
+    background:#fff;
+    padding:70px 30px;
+    text-align:center;
+}
+
+.promos h2{
+    color:#0a2f6b;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.promo-sub{
+    color:#555;
+    margin-bottom:40px;
+}
+
+.promo-cards{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.promo-card{
+    background:linear-gradient(135deg,#0a2f6b,#165bb6);
+    color:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.promo-card h3{
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+.promo-card p{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.code{
+    display:inline-block;
+    background:rgb(255, 255, 255);
+    color:#0a2f6b;
+    padding:8px 15px;
+    border-radius:20px;
+    font-weight:700;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .promo-cards{
+        grid-template-columns:1fr;
+    }
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* NAVBAR */
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:white;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:800;
+    color:#0a2f6b;
+}
+
+.logo span{
+    color:#d62828;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#0a2f6b;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#d62828;
+}
+
+/* HERO */
+.hero{
+    position:relative;
+    height:100vh;
+    margin-top:80px;
+}
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(10,47,107,0.6);
+}
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:10%;
+    transform:translateY(-50%);
+    color:white;
+    max-width:500px;
+    z-index:1;
+}
+
+.hero-content h1{
+    font-size:52px;
+    font-weight:800;
+}
+
+.hero-content h1 span{
+    color:#ffd966;
+}
+
+.hero-content p{
+    margin:20px 0;
+    font-size:18px;
+}
+
+.hero-btn{
+    display:inline-block;
+    padding:14px 32px;
+    background:#d62828;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    font-size:18px;
+}
+
+.hero-btn:hover{
+    background:#b71f1f;
+}
+
+/* FEATURES */
+.features{
+    max-width:1200px;
+    margin:60px auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    padding:0 30px;
+}
+
+.feature{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.feature img{
+    width:70px;
+    margin-bottom:15px;
+}
+
+.feature h3{
+    color:#0a2f6b;
+    margin-bottom:10px;
+}
+
+.feature p{
+    font-size:14px;
+    color:#555;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero-content{
+        left:50%;
+        transform:translate(-50%, -50%);
+        text-align:center;
+    }
+
+    .hero-content h1{
+        font-size:40px;
+    }
+
+    .features{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">JALY <span>Air</span>lines</div>
+    <nav>
+        <a href="jaly.html">Home</a>
+        <a href="about.html">Classes</a>
+        <a href="search.html">Flights</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+
+
+<section class="hero">
+    <img src="plane.png" alt="Airplane">
+    <div class="hero-content">
+        <h1>Experience <span>Jolly Flights</span> in <span>JALY Airlines</span></h1>
+        <p>Experience comfort, safety, and world-class service inspired by Philippine hospitality.</p>
+        <a href="search.html" class="hero-btn"> Flights</a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <div class="feature">
+        <img src="https://img.icons8.com/fluency/96/airplane-take-off.png">
+        <h3>Safe & Comfort</h3>
+        <p>Top safety standards with modern aircraft for worry-free travel.</p>
+    </div>
+
+    <div class="feature">
+        <img src="comfort.png">
+        <h3>Comfort First</h3>
+        <p>Spacious seating and premium onboard experience.</p>
+    </div>
+
+    <div class="feature">
+        <img src="https://img.icons8.com/fluency/96/passport.png">
+        <h3>Easy Booking</h3>
+        <p>Fast and simple flight booking anytime, anywhere.</p>
+    </div>
+</section>
+<!-- HERO SECTION -->
+ <section class="promos">
+    <h2>🔥 Exclusive Promo Deals</h2>
+    <p class="promo-sub">Save more on your next flight with <span>JALY Airlines</span></p>
+
+    <div class="promo-cards">
+
+      <div class="promo-card">
+            <div class="promo-input">
+    <input type="text" placeholder="Enter Promo Code">
+    <button>Apply</button>
+</div>
+
+            <h3>Manila → Cebu</h3>
+            <p>Up to <strong>30% OFF</strong></p>
+            <span class="code">PROMO CODE: JALYCEB30</span>
+        </div>
+
+        <div class="promo-card">
+            <div class="promo-input">
+    <input type="text" placeholder="Enter Promo Code">
+    <button>Apply</button>
+</div>
+
+            <h3>Manila → Davao</h3>
+            <p>Up to <strong>25% OFF</strong></p>
+            <span class="code">PROMO CODE: JALYDVO25</span>
+        </div>
+
+        <div class="promo-card">
+            <div class="promo-input">
+    <input type="text" placeholder="Enter Promo Code">
+    <button>Apply</button>
+</div>
+<h3>All International Flights</h3>
+            <p>Save up to <strong>2,999</strong></p>
+            <span class="code">PROMO CODE: JALY593</span>
+        </div>
+
+        <div class="promo-card">
+            <div class="promo-input">
+    <input type="text" placeholder="Enter Promo Code">
+    <button>Apply</button>
+</div>
+
+</body>
+</html>

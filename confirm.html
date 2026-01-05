@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Booking Confirmation - Jaly Airlines</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f0f4f8;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* --- Navigation --- */
+    nav {
+        background: #ffffff;
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: rgb(203, 17, 17);
+    }
+    nav .logo {
+        font-size: 20px;
+        font-weight: bold;
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+        margin: 0;
+        padding: 0;
+    }
+    nav ul li a {
+        color: rgb(19, 49, 146);
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+    nav ul li a:hover {
+        color: #ffd6d6;
+    }
+
+    /* --- Container --- */
+    .container {
+        max-width: 700px;
+        margin: 50px auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    h2 {
+        color: #98250e;
+    }
+    p {
+        margin: 15px 0;
+        font-size: 16px;
+    }
+    .details {
+        text-align: left;
+        margin: 20px 0;
+        background: #f7f9fb;
+        padding: 20px;
+        border-radius: 10px;
+    }
+    .details p {
+        margin: 5px 0;
+    }
+    button {
+        padding: 15px 25px;
+        background: #134a9e;
+        color: white;
+        border: none;
+        font-size: 16px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition:background 0.3s;
+    }
+    button:hover {
+        background: #ff3b3b;
+    }
+
+    @media (max-width: 600px) {
+        nav ul {
+            flex-direction: column;
+            gap: 10px;
+        }
+        .container {
+            margin: 20px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo"> <span>JALY</span> Airlines</div>
+    <ul>
+        <li><a href="jaly.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+         <li><a href="payment.html">Back</a></li>
+        
+    </ul>
+</nav>
+
+<!-- Booking Confirmation -->
+<div class="container">
+    <h2>🎉 Booking Confirmed!</h2>
+    <p>Thank you for booking with <strong>JALY Airlines</strong>.</p>
+    <p>Your flight details are below:</p>
+
+    <div class="details">
+  <p><strong>Passenger Name:</strong> <span id="name"></span></p>
+  <p><strong>Flight:</strong> <span id="flight"></span></p>
+  <p><strong>From:</strong> <span id="from"></span></p>
+  <p><strong>To:</strong> <span id="to"></span></p>
+  <p><strong>Date:</strong> <span id="date"></span></p>
+  <p><strong>Seat:</strong> <span id="seat"></span></p>
+  <p><strong>Class:</strong> <span id="class"></span></p>
+  <p><strong>Total Paid:</strong> <span id="price"></span></p>
+</div>
+
+
+    <button id="viewTicket">View Ticket</button>
+</div>
+
+<script>
+  document.getElementById("name").textContent =
+    localStorage.getItem("firstName") + " " +
+    localStorage.getItem("lastName");
+
+  document.getElementById("flight").textContent =
+    localStorage.getItem("flight");
+
+  document.getElementById("from").textContent =
+    localStorage.getItem("from");
+
+  document.getElementById("to").textContent =
+    localStorage.getItem("to");
+
+  document.getElementById("date").textContent =
+    localStorage.getItem("date");
+
+  document.getElementById("seat").textContent =
+    localStorage.getItem("seat");
+
+    document.getElementById("class").textContent =
+localStorage.getItem("class");
+
+
+  document.getElementById("price").textContent =
+    localStorage.getItem("price");
+
+  document.getElementById("viewTicket").addEventListener("click", function () {
+    window.location.href = "ticket.html";
+  });
+</script>
+
+
+</body>
+</html>

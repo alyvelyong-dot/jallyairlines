@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Seat Selection | Jaly Airlines</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial;margin:0;background:#f4f7fb}
+nav{background:#fff;padding:15px 40px;display:flex;justify-content:space-between}
+nav a{text-decoration:none;margin-left:15px;color:#333;font-weight:600}
+.container{max-width:800px;margin:60px auto;background:#fff;padding:40px;border-radius:10px;text-align:center;cursor: pointer}
+.seats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:30px 0;cursor: pointer}
+.seat{padding:12px;border:1px solid #ccc;border-radius:5px;cursor:pointer}
+.seat:hover{background:#c62828;color:#fff}
+button{background:#c62828;color:#fff;padding:14px 40px;border:none;border-radius:30px;cursor: pointer}
+.seat.selected {background: #c62828;color: #fff;border-color: #c62828;}
+</style>
+</head>
+
+<body>
+<nav>
+  <strong>JALY Airlines</strong>
+  <div>
+    <a href="passenger.html">Back</a>
+    
+  </div>
+</nav>
+
+<div class="container">
+<h1>Select Your Seat</h1>
+<div class="seats">
+<div class="seat" onclick="selectSeat(this, '1A')">1A</div>
+<div class="seat" onclick="selectSeat(this, '1B')">1B</div>
+<div class="seat" onclick="selectSeat(this, '1C')">1C</div>
+<div class="seat" onclick="selectSeat(this, '2A')">2A</div>
+<div class="seat" onclick="selectSeat(this, '2B')">2B</div>
+<div class="seat" onclick="selectSeat(this, '2C')">2C</div>
+</div>
+<button onclick="next()">Continue to Payment</button>
+</div>
+
+<script>
+function selectSeat(seatButton, seatNumber){
+    document.querySelectorAll('.seat').forEach(s => s.classList.remove('selected'));
+
+    seatButton.classList.add('selected');
+
+    localStorage.setItem("seat", seatNumber);
+}
+
+
+function next(){
+    window.location.href = "payment.html";
+}
+</script>
+
+
+</body>
+</html>

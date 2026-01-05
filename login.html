@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+body{font-family:Arial;background:#f4f7fb}
+.box{max-width:400px;margin:120px auto;background:white;padding:40px;border-radius:10px}
+input{width:100%;padding:14px;margin-bottom:15px}
+button{background:#c62828;color:white;padding:14px;width:100%;border:none}
+</style>
+</head>
+
+<body>
+<div class="box">
+<h1>Login</h1>
+<input type="email" id="email" placeholder="Email" required>
+<input type="password" id="password" placeholder="Password" required>
+<button onclick="login()">Login</button>
+<p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+</div>
+
+
+<script>
+function login(){
+  const email = document.getElementById("email").value;
+  const password = document.getElementById("password").value;
+
+  if(email === "Admin" && password === "1234"){
+    alert("Logged in successfully!");
+    window.location.href = "jaly.html"; // redirect to home
+  } else {
+    alert("Invalid email or password.");
+  }
+}
+</script>
+
+</body>
+</html>

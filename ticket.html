@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>E-Ticket | Jaly Airlines</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{font-family:Arial;background:#f0f4f8;margin:0}
+nav{background:#fff;padding:15px 40px}
+.ticket{max-width:700px;margin:80px auto;background:#fff;padding:40px;border-radius:10px; box-shadow: 0 8px 20px rgba(0,0,0,0.1);}
+.home-btn{
+    padding:10px 20px;
+    border:none;
+    background:#d62828;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.home-btn:hover{
+    background:#b83a3a;
+}
+h1 {
+  color: #d62828;
+  font-family: Arial;
+  font-weight:bolder;
+  font-size: 300;
+  text-align: center;
+  text-decoration: underline;
+}
+.stamp {
+  text-align: right;
+  color: rgb(177, 99, 99);
+  
+}
+</style>
+</head>
+
+<body>
+<nav>
+  <strong>JALY Airlines</strong> |
+ <a href="jaly.html" class="home-btn"> Home</a>
+</nav>
+
+ <div class="ticket">
+  <h1> ✈ TICKET ✈</h1>
+  <p><strong>Passenger Name:</strong> <span id="name"></span></p>
+  <p><strong>Flight:</strong> <span id="flight"></span></p>
+  <p><strong>From:</strong> <span id="from"></span></p>
+  <p><strong>To:</strong> <span id="to"></span></p>
+  <p><strong>Date:</strong> <span id="date"></span></p>
+  <p><strong>Seat:</strong> <span id="seat"></span></p>
+  <p><strong>Class:</strong> <span id="class"></span></p>
+  <p><strong>Total Paid:</strong> <span id="price"></span></p>
+  <br>
+  <p class="stamp"> JALY AIRLINES ✈</p>
+</div>
+
+
+<script>
+  document.getElementById("name").textContent =
+    localStorage.getItem("firstName") + " " +
+    localStorage.getItem("lastName");
+
+  document.getElementById("flight").textContent =
+    localStorage.getItem("flight") || "JALY57AB34";
+
+  document.getElementById("from").textContent =
+    localStorage.getItem("from") || "Manila (MNL)";
+
+  document.getElementById("to").textContent =
+    localStorage.getItem("to") || "Hongkong (HKG)";
+
+  document.getElementById("date").textContent =
+    localStorage.getItem("date") || "2025-12-20";
+
+  document.getElementById("seat").textContent =
+    localStorage.getItem("seat") || "12A";
+
+    document.getElementById("class").textContent =
+localStorage.getItem("class");
+
+
+  document.getElementById("price").textContent =
+    localStorage.getItem("price") || "5,500";
+
+  document.getElementById("viewTicket").addEventListener("click", function () {
+    window.location.href = "ticket.html";
+  });
+</script>
+</body>
+</html>
